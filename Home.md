@@ -14,18 +14,24 @@ Steps to try:
 
 ```xml
 <com.blogspot.cavemanbacktocave.buttonpressbgsrc.MyImageButton
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintDimensionRatio="2:1"
-        app:layout_constraintLeft_toLeftOf="parent"
-        app:layout_constraintRight_toRightOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintWidth_percent="0.4"
+        android:layout_width="100dp"
+        android:layout_height="100dp"        
         app:normalBackground="@drawable/my_background_normal_state"
         app:normalSrc="@drawable/ic_arrow_forward_normal"
         app:pressedBackground="@drawable/my_background_pressed_state"
         app:pressedSrc="@drawable/ic_arrow_forward_pressed" />
 ```
+
+_Left Screen Shot (Normal State):_
+
+`app:normalSrc` is the image source which is normally visible. In our screen shot, it is the right arrow > .
+
+`app:normalBackground` is the background which is normally visible for that image button. In our screen shot, it is the round background 
+
+_Right Screen Shot (Pressed State):_
+
+`app:pressedBackground` is the Background which you want to show when the button is pressed. In our screen shot, it is the green background.
+
+`app:pressedSrc` is the image or icon which you want to show when the button is pressed. 
 
 
